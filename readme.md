@@ -41,6 +41,7 @@ pip install pandas openpyxl
 1. Buat folder baru, misalnya `D:\anomali_sak_ags26`
 2. Copy semua file project ke dalam folder tersebut:
    - `gabung_anomali.py`
+   - `data.xlsx`
    - `part1.sql`
    - `part2.sql`
    - `part3.sql`
@@ -89,7 +90,7 @@ Berisi data wilayah tugas PML dan PPL.
 
 | NKS | Kecamatan | Kelurahan | SLS | PPL | PML |
 |-----|-----------|-----------|-----|-----|-----|
-| 60600019 | DEMPO SELATAN | LUBUK BUNTAK | RT 005 RW 002 | Fitri Musdalena | Sutri Apri Rahadi |
+| 60600019 | DEMPO SELATAN | LUBUK BUNTAK | RT 005 RW 002 | XXXXXXX | YYYYYYYYYY |
 
 > **NKS** diisi hanya angka (tanpa suffix `/ BB` atau sejenisnya).
 
@@ -169,8 +170,8 @@ File output berisi **satu sheet** (`Sheet1`) dengan kolom:
 
 | NKS | Kecamatan | ... | No DSRT | Nama KRT | Anomali | Keterangan |
 |-----|-----------|-----|---------|----------|---------|------------|
-| 10100015 / E+ | DEMPO SELATAN | ... | 1 | DIDIANTO | C3 | [Pekerjaan Utama] ART tergolong bekerja tetapi kode KBLI kosong |
-| 10100015 / E+ | DEMPO SELATAN | ... | 1 | DIDIANTO | C4 | [Pekerjaan Utama] ART tergolong bekerja tetapi kode KBJI kosong |
+| 10100015 / E+ | DEMPO SELATAN | ... | 1 | BBBBBB | C3 | [Pekerjaan Utama] ART tergolong bekerja tetapi kode KBLI kosong |
+| 10100015 / E+ | DEMPO SELATAN | ... | 1 | BBBBBB | C4 | [Pekerjaan Utama] ART tergolong bekerja tetapi kode KBJI kosong |
 
 > Jika satu NKS/DSRT memiliki beberapa anomali, masing-masing anomali akan ditampilkan sebagai baris terpisah.
 
