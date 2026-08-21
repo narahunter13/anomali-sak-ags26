@@ -83,8 +83,6 @@ Berisi kode anomali dan keterangannya.
 | ... | ... |
 | Q3 | [Pengalaman Kerja] ART bekerja dengan jenis pekerjaan golongan... |
 
-> Gunakan file `anomali_keterangan.xlsx` yang sudah tersedia sebagai referensi.
-
 #### Sheet `Database`
 Berisi data wilayah tugas PML dan PPL.
 
@@ -199,9 +197,3 @@ Tutup file Excel output yang sedang terbuka, lalu jalankan ulang script.
 ### Hasil anomali kosong
 - Pastikan kolom anomali di Sheet1/Sheet3 bernilai `1` (terdeteksi) atau `0` (tidak terdeteksi)
 - Pastikan NKS di sheet Database hanya berisi angka (tanpa suffix)
-
----
-
-## Referensi
-
-- Keterangan anomali: http://s.bps.go.id/anomali_sakernas_ags26
